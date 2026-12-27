@@ -48,5 +48,7 @@
 {"tokens": ["Copernicus EMS:MH06:20261210-MDV-829267-MH0601-1-GCDB"], "gdacs_alerts": [], "level_rank": 0, "death_bucket": -1, "title": "Flood in Maldives", "last_seen": "2026-12-23", "posted_at": "2026-12-21"},
 {"tokens": ["IDMC:MH06:82699"], "gdacs_alerts": [], "level_rank": 0, "death_bucket": -1, "title": "Philippines: Flood [ITCZ] - Caraga, Davao Region - 01/12/2026", "last_seen": "2026-12-21", "posted_at": "2026-12-21"},
 {"tokens": ["GDACS:MH04:1018545"], "gdacs_alerts": ["GDACS:MH04:1018545"], "level_rank": 1, "death_bucket": -1, "title": "Drought in Brunei, Indonesia, Cambodia, Laos, Malaysia, Papua New Guinea, Philippines, Vietnam", "last_seen": "2026-12-27", "posted_at": "2026-12-22"},
-{"tokens": ["Copernicus EMS:MH03:20261221-FRA-671561-MH0306-1-GCDB", "IBTrACS:MH03:2026356S10213"], "gdacs_alerts": [], "level_rank": 0, "death_bucket": -1, "title": "Storm in Tuamotu Archipelago, French Polynesia", "last_seen": "2026-12-27", "posted_at": "2026-12-26"}
+{"tokens": ["Copernicus EMS:MH03:20261221-FRA-671561-MH0306-1-GCDB", "IBTrACS:MH03:2026356S10213"], "gdacs_alerts": [], "level_rank": 0, "death_bucket": -1, "title": "Storm in Tuamotu Archipelago, French Polynesia", "last_seen": "2026-12-27", "posted_at": "2026-12-26"},
+{"tokens": ["GDACS:GH01:1584449", "GLIDE:GH01:2026-000228"], "gdacs_alerts": ["GDACS:GH01:1584449"], "level_rank": 1, "death_bucket": -1, "title": "Earthquake in China", "last_seen": "2026-12-27", "posted_at": "2026-12-27"},
+{"tokens": ["Copernicus EMS:MH06:20261223-ECU-817702-MH0603-1-GCDB"], "gdacs_alerts": [], "level_rank": 0, "death_bucket": -1, "title": "Flood in Esmeraldas, Ecuador", "last_seen": "2026-12-27", "posted_at": "2026-12-27"}
 ]
